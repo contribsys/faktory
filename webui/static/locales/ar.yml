@@ -12,23 +12,24 @@ ar:
   Failed: فشل
   Scheduled: مجدول
   Retries: إعادة محاولة
-  Enqueued: في الرتل
+  Enqueued: في الانتظار
   Worker: عامل
   LivePoll: استعلام مباشر
   StopPolling: إيقاف الاستعلامات
-  Queue: رتل
+  Queue: قائمة الانتظار
   Class: نوع
   Job: وظيفة
   Arguments: مدخلات
   Extras: إضافات
   Started: بدأت
   ShowAll: عرض الكل
-  CurrentMessagesInQueue:  الرسائل الحالية في الرتل <span class='title'>%{queue}</span>
-  AddToQueue: إضافة إلى الرتل
+  CurrentMessagesInQueue: الوظائف الحالية في قائمة الانتظار <span class='title'>%{queue}</span>
+  AddToQueue: إضافة إلى قائمة الانتظار
   AreYouSureDeleteJob: هل أنت متأكد من حذف الوظيفة؟
-  AreYouSureDeleteQueue: هل أنت متأكد من حذف الرتل %{queue}؟
+  AreYouSureDeleteQueue: هل أنت متأكد من حذف قائمة الانتظار %{queue}؟
   Delete: حذف
-  Queues: أرتال
+  ClearQueue: مسح
+  Queues: قوائم الانتظار
   Size: حجم
   Actions: إجراءات
   NextRetry: إعادة المحاولة القادمة
@@ -37,16 +38,16 @@ ar:
   Kill: إبطال
   LastRetry: إعادة المحاولة الأخيرة
   OriginallyFailed: فشل أصلا
-  AreYouSure: هل انت متأكد؟
+  AreYouSure: هل أنت متأكد؟
   DeleteAll: حذف الكل
   RetryAll: إعادة المحاولة للكل
-  NoRetriesFound: لاتوجد أي إعادة محاولة
+  NoRetriesFound: لم يُعثر على وظائف لإعادة المحاولة
   Error: خطأ
   ErrorClass: نوع الخطأ
   ErrorMessage: رسالة الخطأ
   ErrorBacktrace: تتبع الخطأ
-  GoBack: إلى الخلف
-  NoScheduledFound: لايوجد وظائف مجدولة
+  GoBack: → رجوع
+  NoScheduledFound: لم يُعثر على وظائف مجدولة
   When: متى
   ScheduledJobs: وظائف مجدولة
   idle: خامل
@@ -55,18 +56,18 @@ ar:
   Connections: اتصالات
   MemoryUsage: استخدام الذاكرة
   PeakMemoryUsage: ذروة استخدام الذاكرة
-  Uptime: زمن العمل
+  Uptime: مدة التشغيل (بالأيام)
   OneWeek: أسبوع
   OneMonth: شهر
   ThreeMonths: ثلاثة أشهر
   SixMonths: ستة أشهر
   Failures: فشل
   DeadJobs: وظائف ميتة
-  NoDeadJobsFound: لاتوجد وظائف ميتة
+  NoDeadJobsFound: لم يُعثر على وظائف ميتة
   Dead: ميتة
   Processes: عمليات
-  Thread: نيسب
-  Threads: نياسب
+  Thread: مسار تنفيذ
+  Threads: مسارات تنفيذ
   Jobs: وظائف
   Paused: إيقاف مؤقت
   Stop: إيقاف
@@ -75,6 +76,10 @@ ar:
   QuietAll: هدوء الكل
   PollingInterval: الفاصل الزمني بين الاستعلامات
   Plugins: الإضافات
-  NotYetEnqueued: لم تدخل الرتل بعد
+  NotYetEnqueued: لم تدخل قائمة الانتظار بعد
   CreatedAt: أنشئت في
   BackToApp: العودة إلى التطبيق
+  CommandsExecuted: الأوامر المنفَّذة
+  Pause: إيقاف مؤقت
+  Resume: استئناف
+  RetriesRemaining: المحاولات المتبقية
